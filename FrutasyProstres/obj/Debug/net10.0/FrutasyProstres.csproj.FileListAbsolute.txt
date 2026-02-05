@@ -1,0 +1,14 @@
+C:\FrutasyPostres\FrutasyProstres\bin\Debug\net10.0\FrutasyProstres.exe
+C:\FrutasyPostres\FrutasyProstres\bin\Debug\net10.0\FrutasyProstres.deps.json
+C:\FrutasyPostres\FrutasyProstres\bin\Debug\net10.0\FrutasyProstres.runtimeconfig.json
+C:\FrutasyPostres\FrutasyProstres\bin\Debug\net10.0\FrutasyProstres.dll
+C:\FrutasyPostres\FrutasyProstres\bin\Debug\net10.0\FrutasyProstres.pdb
+C:\FrutasyPostres\FrutasyProstres\obj\Debug\net10.0\FrutasyProstres.GeneratedMSBuildEditorConfig.editorconfig
+C:\FrutasyPostres\FrutasyProstres\obj\Debug\net10.0\FrutasyProstres.AssemblyInfoInputs.cache
+C:\FrutasyPostres\FrutasyProstres\obj\Debug\net10.0\FrutasyProstres.AssemblyInfo.cs
+C:\FrutasyPostres\FrutasyProstres\obj\Debug\net10.0\FrutasyProstres.csproj.CoreCompileInputs.cache
+C:\FrutasyPostres\FrutasyProstres\obj\Debug\net10.0\FrutasyProstres.dll
+C:\FrutasyPostres\FrutasyProstres\obj\Debug\net10.0\refint\FrutasyProstres.dll
+C:\FrutasyPostres\FrutasyProstres\obj\Debug\net10.0\FrutasyProstres.pdb
+C:\FrutasyPostres\FrutasyProstres\obj\Debug\net10.0\FrutasyProstres.genruntimeconfig.cache
+C:\FrutasyPostres\FrutasyProstres\obj\Debug\net10.0\ref\FrutasyProstres.dll
